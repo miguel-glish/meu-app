@@ -1,0 +1,56 @@
+import { StyleSheet } from 'react-native';
+
+export const homeStyles = StyleSheet.create({
+  homeContainer: {
+    flexGrow: 1,
+    paddingHorizontal: 22,
+    paddingTop: 42,
+    paddingBottom: 32,
+    gap: 18,
+    justifyContent: 'center',
+    backgroundColor: '#090A12',
+  },
+  logoBox: {
+    alignItems: 'center',
+    marginBottom: 12,
+    paddingVertical: 22,
+    paddingHorizontal: 18,
+    borderRadius: 28,
+    backgroundColor: '#111522',
+    borderWidth: 1,
+    borderColor: '#232A3D',
+    shadowColor: '#FF6B35',
+    shadowOffset: { width: 0, height: 14 },
+    shadowOpacity: 0.18,
+    shadowRadius: 24,
+    elevation: 10,
+  },
+  logoIcon: {
+    fontSize: 58,
+    marginBottom: 10,
+  },
+  logoTitle: {
+    fontSize: 44,
+    fontWeight: '900',
+    color: '#FFFFFF',
+    letterSpacing: 5,
+  },
+  logoAccent: { color: '#FF7A3D' },
+  logoSub: {
+    fontSize: 13,
+    color: '#98A2B3',
+    marginTop: 8,
+    letterSpacing: 1.2,
+    textTransform: 'uppercase',
+    fontWeight: '700',
+  },
+  membroTag: {
+    backgroundColor: '#FF6B351C',
+    borderRadius: 999,
+    paddingHorizontal: 15,
+    paddingVertical: 8,
+    borderWidth: 1,
+    borderColor: '#FF8A55',
+  },
+  membroText: { color: '#FFB088', fontWeight: '900', fontSize: 14 },
+});

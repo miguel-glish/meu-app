@@ -1,0 +1,48 @@
+import { StyleSheet } from 'react-native';
+
+export const diasStyles = StyleSheet.create({
+  diasContainer: {
+    padding: 18,
+    paddingBottom: 28,
+    gap: 14,
+  },
+  diaCard: {
+    backgroundColor: '#121826',
+    borderRadius: 22,
+    padding: 18,
+    flexDirection: 'row',
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#263146',
+    minHeight: 88,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 10 },
+    shadowOpacity: 0.18,
+    shadowRadius: 14,
+    elevation: 6,
+  },
+  diaCardHoje: {
+    borderColor: '#FF8A55',
+    borderWidth: 2,
+    shadowColor: '#FF6B35',
+    shadowOffset: { width: 0, height: 12 },
+    shadowOpacity: 0.3,
+    shadowRadius: 16,
+    elevation: 8,
+  },
+  diaEmoji: {
+    fontSize: 28,
+    marginRight: 15,
+    width: 50,
+    height: 50,
+    borderRadius: 25,
+    textAlign: 'center',
+    textAlignVertical: 'center',
+    backgroundColor: '#060910',
+    overflow: 'hidden',
+    lineHeight: 50,
+  },
+  diaNome: { fontSize: 19, fontWeight: '900', color: '#FFFFFF' },
+  diaQtd: { fontSize: 12, color: '#7D89A0', marginTop: 4, fontWeight: '600' },
+  diaSetinha: { fontSize: 24, color: '#556677', fontWeight: '900' },
+});
